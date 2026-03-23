@@ -26,6 +26,9 @@ dependencies:
   '@tiptap/starter-kit':
     specifier: ^2.1.16
     version: 2.1.16(@tiptap/pm@2.1.16)
+  '@types/dompurify':
+    specifier: ^3.0.5
+    version: 3.0.5
   dompurify:
     specifier: ^3.0.8
     version: 3.0.8
@@ -253,10 +256,6 @@ packages:
     peerDependencies:
       '@effect-ts/otel-node': '*'
     peerDependenciesMeta:
-      '@effect-ts/core':
-        optional: true
-      '@effect-ts/otel':
-        optional: true
       '@effect-ts/otel-node':
         optional: true
     dependencies:
@@ -2083,6 +2082,7 @@ packages:
 
   /acorn-import-assertions@1.9.0(acorn@8.11.3):
     resolution: {integrity: sha512-cmMwop9x+8KFhxvKrKfPYmN6/pKTYYHBqLa0DfvVZcKMJWNyWLnaqND7dx/qn66R7ewM1UX5XMaDVP5wlVTaVA==}
+    deprecated: package has been renamed to acorn-import-attributes
     peerDependencies:
       acorn: ^8
     dependencies:
